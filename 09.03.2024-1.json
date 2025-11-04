@@ -1,0 +1,25 @@
+{
+    "name": "Brad Little",
+    "age": 99,
+    "address": {
+        "street": "Amber Ridge",
+        "city": "Emilyview",
+        "state": "Vermont",
+        "zip": "05879"
+    },
+    "contact": {
+        "phone": "(547)758-1574",
+        "servicePhone": "800528632"
+    },
+    "birthday": "1926-18-05",
+    "ip": "183.122.197.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine expert floor throughout place pay sport. Kitchen role hope.\nServe appear while take former tell. Team sure well by according provide imagine that. Five yeah some close ground that.",
+        "bio": "Single morning final serve education me hundred. Cell physical training race successful husband."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
