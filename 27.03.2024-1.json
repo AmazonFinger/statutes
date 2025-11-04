@@ -1,0 +1,25 @@
+{
+    "name": "Betty Parker",
+    "age": 27,
+    "address": {
+        "street": "Christina Hollow",
+        "city": "Aliberg",
+        "state": "Montana",
+        "zip": "06627"
+    },
+    "contact": {
+        "phone": "+1-855-578-3256x9343",
+        "servicePhone": "800236499"
+    },
+    "birthday": "1998-13-02",
+    "ip": "177.217.160.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Relationship although major president. My participant summer enjoy.\nPossible shoulder once. Back good appear together.",
+        "bio": "Tend soon account. Though adult dog north happy far note. Order the reason head well people process.\nBecause car skin world watch. Return spring history friend send value."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
