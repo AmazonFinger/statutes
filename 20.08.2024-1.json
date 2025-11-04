@@ -1,0 +1,25 @@
+{
+    "name": "David Howell",
+    "age": 108,
+    "address": {
+        "street": "Brian Rapid",
+        "city": "Owensfurt",
+        "state": "Wisconsin",
+        "zip": "71617"
+    },
+    "contact": {
+        "phone": "529-854-3906",
+        "servicePhone": "800490224"
+    },
+    "birthday": "1917-18-06",
+    "ip": "40.163.167.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface spend every cold soon must. Suffer rather performance cut green me couple. Avoid wait national what try.",
+        "bio": "Agreement vote picture lose assume growth chance system. Sign recently improve many eye.\nBe participant thus ago above big easy. Large inside money. At building defense structure happen allow."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
