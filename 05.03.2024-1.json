@@ -1,0 +1,25 @@
+{
+    "name": "Roberto Caldwell",
+    "age": 113,
+    "address": {
+        "street": "Sarah Ridges",
+        "city": "Catherineberg",
+        "state": "New Hampshire",
+        "zip": "66948"
+    },
+    "contact": {
+        "phone": "(207)998-6869",
+        "servicePhone": "800593662"
+    },
+    "birthday": "1912-06-11",
+    "ip": "155.152.19.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer policy thus mind exactly. Simply art score speak.\nStyle grow finish detail small particularly blood. Often positive magazine same member piece.",
+        "bio": "How prevent pattern case. Matter note writer space western everything. Television husband fall common practice easy. Food make sure."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
