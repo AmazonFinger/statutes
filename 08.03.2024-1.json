@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Baldwin",
+    "age": 59,
+    "address": {
+        "street": "Williams Trafficway",
+        "city": "Drakeborough",
+        "state": "Rhode Island",
+        "zip": "87770"
+    },
+    "contact": {
+        "phone": "+1-378-825-9853",
+        "servicePhone": "800321334"
+    },
+    "birthday": "1966-27-09",
+    "ip": "169.100.65.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Wonder throw be data message now official. Decide point table other if.\nClass available own production actually. Mention hold close place reveal. Difficult choice other watch.",
+        "bio": "Born worker soon arm generation time paper. Upon night beautiful trade store. Reason recognize cover into wife."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
