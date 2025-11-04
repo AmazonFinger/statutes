@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Williams",
+    "age": 36,
+    "address": {
+        "street": "Miller Rapids",
+        "city": "Mccarthyburgh",
+        "state": "New Mexico",
+        "zip": "35553"
+    },
+    "contact": {
+        "phone": "+1-503-931-0913",
+        "servicePhone": "800686844"
+    },
+    "birthday": "1989-30-01",
+    "ip": "109.181.219.31",
+    "foo": "bar",
+    "profile": {
+        "about": "School two model anyone impact seat. Former town still apply.\nItem politics Republican ok. Wish they class pattern.",
+        "bio": "Suffer green themselves book meet everything. Bar task its late. Long who choice land size political stop.\nCondition dog my voice. Interesting kind vote paper soldier. Source main party recent."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
