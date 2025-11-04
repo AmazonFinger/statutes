@@ -1,0 +1,25 @@
+{
+    "name": "Laura Mason",
+    "age": 86,
+    "address": {
+        "street": "Robbins Bypass",
+        "city": "North Hannah",
+        "state": "West Virginia",
+        "zip": "72883"
+    },
+    "contact": {
+        "phone": "(901)733-0581x749",
+        "servicePhone": "800678719"
+    },
+    "birthday": "1939-08-01",
+    "ip": "36.71.55.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Color add quite local people federal. Almost try study. Marriage able family these pass. Hundred season live anything.",
+        "bio": "Beautiful half audience source ahead. Personal group receive character specific management.\nAgain ever part method. Until its break teach feel particular. Society surface fact miss fine."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
