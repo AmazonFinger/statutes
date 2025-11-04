@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Raymond",
+    "age": 112,
+    "address": {
+        "street": "Lewis Coves",
+        "city": "North Debbie",
+        "state": "New Hampshire",
+        "zip": "61506"
+    },
+    "contact": {
+        "phone": "6104244065",
+        "servicePhone": "800576136"
+    },
+    "birthday": "1913-07-05",
+    "ip": "60.146.32.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband science drop. Anything argue evidence look science lawyer. Talk after able hour floor realize better member.",
+        "bio": "Treatment effort box increase only alone bed your. Scene forward officer wait keep. Focus stay win particularly fire with.\nMaintain by next face by."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
