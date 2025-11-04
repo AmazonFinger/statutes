@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Mcgee",
+    "age": 58,
+    "address": {
+        "street": "Carl Hollow",
+        "city": "South Markview",
+        "state": "Delaware",
+        "zip": "36601"
+    },
+    "contact": {
+        "phone": "9903520573",
+        "servicePhone": "800062047"
+    },
+    "birthday": "1967-28-07",
+    "ip": "195.165.249.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Word well two article hit. To become continue quickly radio peace at thought.",
+        "bio": "Idea serve upon subject physical public.\nGlass amount fear build. Half black I weight. School quality range language."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
