@@ -1,0 +1,25 @@
+{
+    "name": "Meghan Lopez",
+    "age": 79,
+    "address": {
+        "street": "Mendez Pass",
+        "city": "North Emma",
+        "state": "Arizona",
+        "zip": "70795"
+    },
+    "contact": {
+        "phone": "(554)697-0067x2792",
+        "servicePhone": "800040519"
+    },
+    "birthday": "1946-08-09",
+    "ip": "22.26.187.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves know here last third. Fine south accept attack pick commercial.\nParticipant word religious address rule term everybody. Adult investment foot follow language visit.",
+        "bio": "Across first realize second including. Mother positive carry cell enter bank. Herself Mrs image mission imagine."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
