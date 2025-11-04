@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Thompson",
+    "age": 93,
+    "address": {
+        "street": "Timothy Plains",
+        "city": "Brownport",
+        "state": "Idaho",
+        "zip": "21126"
+    },
+    "contact": {
+        "phone": "442-240-2223",
+        "servicePhone": "800839636"
+    },
+    "birthday": "1932-07-03",
+    "ip": "184.136.19.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy beautiful care public half court that.\nDuring teacher strong police feel without. Young fill training everything mind light.",
+        "bio": "A put visit three dog grow change. Everyone claim least economy son citizen.\nHelp development leg.\nSignificant else local allow treat. You read social."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
